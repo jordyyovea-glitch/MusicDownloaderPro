@@ -1,0 +1,33 @@
+﻿# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Descargas
+downloads/
+*.mp3
+*.m4a
+*.wav
+*.zip
+
+# Logs
+logs/
+*.log
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
